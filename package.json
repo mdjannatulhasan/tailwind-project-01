@@ -19,7 +19,7 @@
   "homepage": "https://github.com/mdjannatulhasan/tailwind-project-01#readme",
   "devDependencies": {
     "autoprefixer": "^10.2.6",
-    "postcss": "^8.3.5",
+    "postcss": "^8.5.8",
     "tailwindcss": "^2.2.2"
   }
 }
